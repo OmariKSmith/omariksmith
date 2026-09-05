@@ -1,4 +1,4 @@
-<h1>Welcome visitors, I'm Omari <br/><a href="https://www.linkedin.com/in/omari-smith-529746302">Certified Java Programmer</a>, <a href="https://www.linkedin.com/in/omari-smith-529746302/">Java Tutor</a>
+<h1>Welcome visitors, I'm Omari <br/><a href="https://www.linkedin.com/in/omari-smith-529746302">Certified Java Programmer</a>, <a href="https://www.linkedin.com/in/omari-smith-529746302/">FullStack Engineer</a>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Backend%20%7C%20Fullstack-blue" />

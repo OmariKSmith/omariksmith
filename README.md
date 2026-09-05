@@ -55,15 +55,17 @@
 
 <p>
 Simple Bellman Ford based navigation demo that demonstrates the benefits of heuristic based path finding.
+<p>Select from drop down menus the city (vectors), then press the ROUTE button to plot the path. </p>  
 Select from drop down menus the city (vectors), then press the ROUTE button to plot the path. 
 NOTE: This is written in pure html for demo purposes only. Actual stack on main is SpringBoot React.  
 <a href="https://omariksmith.github.io/NavigationEngine/">View Repo</a>
 </p>
 
-### 🔹 Another Project
+### 🔹 Rail Yard Navigation Engine Demo
 <p>
-Another description.  
-<a href="https://github.com/yourusername/project2">View Repo</a>
+A rail yard navigation engine with path conflict detection heuristics.
+<p>Use mouse to select switch points  then press the compare button </p>  
+<a href="https://omariksmith.github.io/RailYardNavigationEngine/">View Repo</a>
 </p>
 
 ---

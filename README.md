@@ -64,7 +64,8 @@ NOTE: This is written in pure html for demo purposes only. Actual stack on main 
 ### 🔹 Rail Yard Navigation Engine Demo
 <p>
 A rail yard navigation engine with path conflict detection heuristics.
-<p>Use mouse to select switch points  then press the compare button </p>  
+<p> Use mouse to select 2 opposing switch points to route a train.</p> 
+<p>Add at least one other train then press the check points button</p>
 <a href="https://omariksmith.github.io/RailYardNavigationEngine/">View Repo</a>
 </p>
 

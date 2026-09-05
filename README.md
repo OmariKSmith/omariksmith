@@ -52,9 +52,10 @@
 ## 📂 Featured Projects
 
 ### 🔹 Project Title
+
 <p>
 A short description of your project.  
-<a href="https://github.com/yourusername/project">View Repo</a>
+<a href="https://omariksmith.github.io/NavigationEngine/">View Repo</a>
 </p>
 
 ### 🔹 Another Project

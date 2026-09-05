@@ -13,7 +13,7 @@
 ## 🚀 About Me
 - 🔭 I’m currently working on **YAML based Cross-Platform AI Scripting Language**
 - 🌱 I’m learning **Generative AI For Coding**
-- 💬 Ask me about **Java, Spring, Relational Databases, JSON objects, Chicago Deep Dish Pizza**
+- 💬 Ask me about **Java, Spring, Relational Databases, JSON objects, Chicago Deep Dish Pizza :)**
 - 📫 How to reach me: **osmith5544f@gmail.com**
 
 ---

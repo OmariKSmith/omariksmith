@@ -51,10 +51,12 @@
 
 ## 📂 Featured Projects
 
-### 🔹 Project Title
+### 🔹 Navigation Engine Demo
 
 <p>
-A short description of your project.  
+Simple Bellman Ford based navigation demo that demonstrates the benefits of heuristic based path finding.
+Select from drop down menus the city (vectors), then press the ROUTE button to plot the path. 
+NOTE: This is written in pure html for demo purposes only. Actual stack on main is SpringBoot React.  
 <a href="https://omariksmith.github.io/NavigationEngine/">View Repo</a>
 </p>
 

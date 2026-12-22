@@ -55,7 +55,7 @@
 
 <p>
 A JavaFx applcation used to create general drop and drag quizzes.
-<a href="https://omariksmith.github.io/QuizCreatorV2/">View Repo</a>
+<a href="https://github.com/OmariKSmith/QuizCreatorV2">View Repo</a> 
 </p>
 
 ### 🔹 Navigation Engine Demo

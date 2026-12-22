@@ -11,7 +11,7 @@
 ---
 
 ## 🚀 About Me
-- 🔭 I’m currently working on **YAML based Cross-Platform AI Scripting Language**
+- 🔭 I’m currently working on **Java based visual quiz/test tool suite for training computer science students  **
 - 🌱 I’m learning **Generative AI For Coding**
 - 💬 Ask me about **Java, Spring, Relational Databases, JSON objects, Chicago Deep Dish Pizza :)**
 - 📫 How to reach me: **osmith5544f@gmail.com**

@@ -51,6 +51,13 @@
 
 ## 📂 Featured Projects
 
+### 🔹 QuizCreator JavaFx Demo
+
+<p>
+A JavaFx applcation used to create general drop and drag quizzes.
+<a href="https://omariksmith.github.io/QuizCreatorV2/">View Repo</a>
+</p>
+
 ### 🔹 Navigation Engine Demo
 
 <p>
@@ -71,12 +78,6 @@ A rail yard navigation engine with path conflict detection heuristics.
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=tokyonight" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact&theme=tokyonight" height="160" />
-</p>
 
 ---
 
